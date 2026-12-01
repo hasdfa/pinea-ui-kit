@@ -300,7 +300,7 @@ function OverviewTileView({ tile }: { tile: OverviewTile }) {
   return (
     <StatTile className="gap-2.5 p-3.5">
       {header}
-      <StatTileValue value={tile.value} unit={tile.unit} className="[&>p]:text-[1.75rem]">
+      <StatTileValue value={tile.value} unit={tile.unit} className="flex-wrap gap-y-1.5 [&>p]:text-[1.75rem]">
         {tile.badge ? <StatTileBadge>{tile.badge}</StatTileBadge> : null}
       </StatTileValue>
       {tile.kind === "area" ? (
@@ -564,9 +564,10 @@ export function OpsDashboard({
         <DetailCard
           key={selected.id}
           aria-label={`${selected.name} details`}
-          className="mx-4 w-auto self-stretch duration-300 ease-out motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-bottom-4 sm:mx-auto sm:w-[22rem] lg:absolute lg:right-[calc(var(--col)+2rem)] lg:bottom-6 lg:z-20 lg:mx-0 lg:w-[18.5rem] lg:motion-safe:slide-in-from-bottom-0 lg:motion-safe:slide-in-from-right-6 xl:w-[19.5rem]"
+          className="mx-4 w-auto self-stretch duration-300 ease-out motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-bottom-4 sm:mx-auto sm:w-[22rem] lg:absolute lg:top-24 lg:right-[calc(var(--col)+9rem)] lg:z-20 lg:mx-0 lg:w-[18.5rem] lg:motion-safe:slide-in-from-bottom-0 lg:motion-safe:slide-in-from-right-6 xl:w-[19.5rem]"
         >
           <DetailCardMedia
+            className="lg:aspect-[16/6]"
             badge={
               <>
                 <Icon name={selected.detail.badge.icon} />
@@ -709,7 +710,7 @@ export function OpsDashboard({
       </div>
 
       {/* Bottom analytics */}
-      <div className="grid gap-3 px-4 md:grid-cols-2 lg:absolute lg:right-[calc(var(--col)+2rem)] lg:bottom-4 lg:left-4 lg:grid-cols-[minmax(18rem,5fr)_minmax(0,7fr)] lg:px-0">
+      <div className="grid gap-3 px-4 md:grid-cols-2 lg:absolute lg:right-[calc(var(--col)+2rem)] lg:bottom-4 lg:left-4 lg:grid-cols-[minmax(17rem,4fr)_minmax(0,8fr)] lg:px-0">
         <Panel className="shadow-[0_24px_48px_-24px_rgb(0_0_0/0.6)] lg:bg-surface-1/90 lg:backdrop-blur-xl">
           <PanelHeader>
             <div>
