@@ -41,21 +41,13 @@ import { ProgressRing } from "@/components/ui/progress-ring"
 import { ScoreBars } from "@/components/ui/score-bars"
 import { StatChip, StatChipGroup } from "@/components/ui/stat-chip"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
+import { treeFinderSteps, type TreeFinderStep } from "@/lib/examples/tree-finder-steps"
 
 /* ------------------------------------------------------------------ */
 /* Step model                                                          */
 /* ------------------------------------------------------------------ */
 
-/** `search` is the landing screen; the other four are the named screens. */
-type TreeFinderStep = "search" | "found" | "measured" | "pickup" | "match"
 type Tab = "tree" | "pickup" | "match"
-
-const treeFinderSteps = [
-  { step: "found", title: "Your tree, found", caption: "From the trail to the right fir" },
-  { step: "measured", title: "Every tree, measured", caption: "Height, shape and species" },
-  { step: "pickup", title: "Book the pickup", caption: "Cut fresh on the day" },
-  { step: "match", title: "Why it matches", caption: "Scored on what matters to you" },
-] as const satisfies readonly { step: TreeFinderStep; title: string; caption: string }[]
 
 /** Index into treeFinderSteps; the landing screen belongs to the first step. */
 function treeFinderStepIndex(step: TreeFinderStep) {
@@ -701,4 +693,4 @@ function TreeFinderShowcase({ intro }: { intro: React.ReactNode }) {
   )
 }
 
-export { TreeFinder, TreeFinderShowcase, treeFinderSteps, treeFinderStepIndex, type TreeFinderStep, type TreeFinderProps }
+export { TreeFinder, TreeFinderShowcase, treeFinderStepIndex, type TreeFinderProps }

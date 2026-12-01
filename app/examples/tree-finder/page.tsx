@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
-import { TreeFinder, TreeFinderShowcase, treeFinderSteps } from "@/components/examples/tree-finder"
+import { TreeFinder, TreeFinderShowcase } from "@/components/examples/tree-finder"
+import { treeFinderSteps } from "@/lib/examples/tree-finder-steps"
 import { examples } from "@/lib/examples"
 import { getPalette } from "@/lib/palettes"
 
