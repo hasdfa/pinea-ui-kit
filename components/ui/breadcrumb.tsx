@@ -47,7 +47,7 @@ function BreadcrumbLink({
     defaultTagName: "a",
     props: mergeProps<"a">(
       {
-        className: cn("transition-colors hover:text-foreground", className),
+        className: cn("rounded-full transition-colors outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/40", className),
       },
       props
     ),
@@ -81,7 +81,7 @@ function BreadcrumbSeparator({
       data-slot="breadcrumb-separator"
       role="presentation"
       aria-hidden="true"
-      className={cn("[&>svg]:size-3.5", className)}
+      className={cn("text-muted-foreground/60 [&>svg]:size-3.5", className)}
       {...props}
     >
       {children ?? (
@@ -101,7 +101,7 @@ function BreadcrumbEllipsis({
       role="presentation"
       aria-hidden="true"
       className={cn(
-        "flex size-5 items-center justify-center [&>svg]:size-4",
+        "flex size-6 items-center justify-center rounded-full bg-surface-3 [&>svg]:size-3.5",
         className
       )}
       {...props}

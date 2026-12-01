@@ -8,7 +8,7 @@ const statTileVariants = cva(
   {
     variants: {
       variant: {
-        default: "border-white/[0.06] bg-surface-3/70",
+        default: "border-foreground/[0.06] bg-surface-3/70",
         flat: "border-border bg-surface-1",
         glass: "border-glass-border bg-glass backdrop-blur-xl",
       },

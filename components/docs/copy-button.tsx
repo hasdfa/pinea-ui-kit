@@ -6,6 +6,24 @@ import { CheckIcon, CopyIcon } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
+/** Copies text and reports `copied` for `resetAfter` ms. */
+export function useCopy(resetAfter = 1600) {
+  const [copied, setCopied] = React.useState(false)
+
+  React.useEffect(() => {
+    if (!copied) return
+    const t = setTimeout(() => setCopied(false), resetAfter)
+    return () => clearTimeout(t)
+  }, [copied, resetAfter])
+
+  const copy = (value: string) => {
+    void navigator.clipboard.writeText(value)
+    setCopied(true)
+  }
+
+  return { copied, copy }
+}
+
 export function CopyButton({
   value,
   className,
@@ -13,13 +31,7 @@ export function CopyButton({
   value: string
   className?: string
 }) {
-  const [copied, setCopied] = React.useState(false)
-
-  React.useEffect(() => {
-    if (!copied) return
-    const t = setTimeout(() => setCopied(false), 1600)
-    return () => clearTimeout(t)
-  }, [copied])
+  const { copied, copy } = useCopy()
 
   return (
     <Button
@@ -27,10 +39,7 @@ export function CopyButton({
       variant="ghost"
       aria-label={copied ? "Copied" : "Copy to clipboard"}
       className={cn("text-muted-foreground", className)}
-      onClick={() => {
-        void navigator.clipboard.writeText(value)
-        setCopied(true)
-      }}
+      onClick={() => copy(value)}
     >
       {copied ? <CheckIcon /> : <CopyIcon />}
     </Button>

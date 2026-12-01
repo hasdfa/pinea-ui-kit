@@ -530,6 +530,711 @@
       }
     },
     {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "A stack of collapsible sections where headings reveal their content, one or many open at a time.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/accordion.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aerial-map",
+      "type": "registry:ui",
+      "title": "Aerial Map",
+      "description": "A procedural, seeded top-down \"photo\" drawn from palette tokens, plus a canvas for pins, zones and routes placed in percentage coordinates.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/aerial-map.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "app-logo",
+      "type": "registry:ui",
+      "title": "App Logo",
+      "description": "Product lockup: a rounded-square accent mark with any icon and a wordmark ending in an accent period (Pinea.).",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/app-logo.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "A round user image with an initials fallback on a soft accent fill, plus status badge and overlapping groups.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/avatar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "A small pill that labels status, category or count, with soft, success, warning and destructive tones.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bar-chart",
+      "type": "registry:ui",
+      "title": "Bar Chart",
+      "description": "Capsule bars on capsule tracks with y-axis ticks, month labels and one highlighted bar with a pill tooltip. Optionally follows the pointer.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/bar-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "title": "Breadcrumb",
+      "description": "A trail showing where the current page sits in the hierarchy, with an ellipsis for collapsed levels.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/breadcrumb.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "A pill button with an accent default, quiet outline and ghost forms, glass for imagery and an inverse call to action.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "A rounded surface-1 container with header, action slot, content and footer for grouped information.",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chart",
+      "type": "registry:ui",
+      "title": "Chart",
+      "description": "Recharts wrappers that bind series colors to chart tokens and style the tooltip and legend as pills.",
+      "dependencies": [
+        "recharts",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "A rounded checkbox that fills with the accent and shows a check when selected.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:ui",
+      "title": "Collapsible",
+      "description": "An unstyled disclosure that shows or hides a region, for lists with a Show more toggle.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/collapsible.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "detail-card",
+      "type": "registry:ui",
+      "title": "Detail Card",
+      "description": "The stand, hole or plot card that floats beside the map: photo with a status badge and menu, title, meta line, hero metric with trend, stats and one action or a done line.",
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/detail-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "A modal window on a dimmed backdrop for confirmations and short forms, with a rounded-3xl popover surface.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "title": "Dropdown Menu",
+      "description": "A menu of actions opened from a button, with shortcuts, checkbox and radio items, groups and submenus.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "type": "registry:ui",
+      "title": "Empty",
+      "description": "An empty state with an icon tile, title, description and a call to action.",
+      "dependencies": [
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/empty.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "type": "registry:ui",
+      "title": "Field",
+      "description": "Form layout primitives: labels, descriptions, errors, groups and sets around any control.",
+      "dependencies": [
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/label.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/separator.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "gauge",
+      "type": "registry:ui",
+      "title": "Gauge",
+      "description": "A 200° arc meter with a tick ring, a large center value and a small caption, for a single rate out of 100.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/gauge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "glass",
+      "type": "registry:ui",
+      "title": "Glass",
+      "description": "The iOS liquid-glass surface: translucent fill, lit top edge, strong backdrop blur and an optional iridescent refraction edge. Every Glass (iOS) component builds on it.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/glass.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "glass-cta",
+      "type": "registry:ui",
+      "title": "Glass CTA",
+      "description": "A floating glass pill call-to-action with a leading ring counter, a title and a subtitle. Built on Base UI Button, so it can render as a link.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/glass.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/glass-cta.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "glass-sheet",
+      "type": "registry:ui",
+      "title": "Glass Sheet",
+      "description": "The iOS bottom sheet as a presentational container: strong glass with a refraction edge, 36px corners, an optional grabber, a header row for tabs and a body that can collapse.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/glass.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/glass-sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "glass-tabs",
+      "type": "registry:ui",
+      "title": "Glass Tabs",
+      "description": "Segmented tabs on Base UI Tabs: icon and label triggers on a glass rail, a lighter glass capsule that slides to the active tab, and a trailing action slot.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/glass.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/glass-tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "glass-toast",
+      "type": "registry:ui",
+      "title": "Glass Toast",
+      "description": "A glass pill toast with an accent check circle and one line of text. Use the component inline, or call glassToast() to show it through sonner.",
+      "dependencies": [
+        "lucide-react",
+        "sonner"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/glass.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/sonner.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/glass-toast.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hero-count",
+      "type": "registry:ui",
+      "title": "Hero Count",
+      "description": "A giant thin number with an inline caption and a sub-line, for the top of a screen. Counts up from `from` to `value` on mount with requestAnimationFrame.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/hero-count.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "A single-line text field as a pill on surface-3.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input-group",
+      "type": "registry:ui",
+      "title": "Input Group",
+      "description": "An input or textarea pill with icons, text, buttons or keyboard hints attached inside it.",
+      "dependencies": [
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/button.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/input.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/textarea.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/input-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "item",
+      "type": "registry:ui",
+      "title": "Item",
+      "description": "A flexible row with media, title, description and actions for lists of people, stands and settings.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/separator.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/item.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "kbd",
+      "type": "registry:ui",
+      "title": "Kbd",
+      "description": "A keycap-style label for keyboard shortcuts, with a group wrapper for chords.",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/kbd.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "An accessible label for a form control.",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/label.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "layer-toggle",
+      "type": "registry:ui",
+      "title": "Layer Toggle",
+      "description": "Single-select pill group for map layers (Height, Density, Orders, Frost). One layer is always on; the active pill takes the accent fill.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/toggle-group.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/layer-toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lollipop-chart",
+      "type": "registry:ui",
+      "title": "Lollipop Chart",
+      "description": "Thin stems with dot heads for small counts, with an optional dashed limit line and one accent stem.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/lollipop-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "map-pin",
+      "type": "registry:ui",
+      "title": "Map Pin",
+      "description": "A pill label (name · status) on a stem with a dot that marks the exact spot. Four states: default, selected, done and muted.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/aerial-map.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/map-pin.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "measure-card",
+      "type": "registry:ui",
+      "title": "Measure Card",
+      "description": "A glass card for one measurement: uppercase eyebrow, a big thin value with its unit, a thin accent meter and a caption that says what the number means.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/glass.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/measure-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "media-card",
+      "type": "registry:ui",
+      "title": "Media Card",
+      "description": "A photo card: any image node fills it, glass badges sit in a label row on top, and a title with a subline reads over a gradient scrim at the bottom.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/glass.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/media-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "message-list",
+      "type": "registry:ui",
+      "title": "Message List",
+      "description": "Recent messages with gradient initials avatars, sender, one-line preview and time, an unread state, and a header with a View all slot.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/avatar.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/message-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "nav-rail",
+      "type": "registry:ui",
+      "title": "Nav Rail",
+      "description": "The fluid sidebar: a collapsed icon rail (active item in an accent circle) that expands into a labeled list (active item in a grey capsule).",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/nav-rail.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "notification-button",
+      "type": "registry:ui",
+      "title": "Notification Button",
+      "description": "A round icon button with an accent dot when something is unread. The count is part of its accessible name.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/notification-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "panel",
       "type": "registry:ui",
       "title": "Panel",
@@ -548,6 +1253,355 @@
       ]
     },
     {
+      "name": "phone-frame",
+      "type": "registry:ui",
+      "title": "Phone Frame",
+      "description": "A decorative iPhone-like device frame — 56px corners, dynamic island, a 9:41 status bar and the home indicator — with a full-bleed screen slot for presenting Glass (iOS) layouts.",
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/phone-frame.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "A small floating surface anchored to a trigger, for filters, contact cards and quick settings.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/popover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "title": "Progress",
+      "description": "A capsule progress bar with an accent gradient fill on a track, with optional label and value.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress-ring",
+      "type": "registry:ui",
+      "title": "Progress Ring",
+      "description": "A single accent ring with the value and a short caption in the center, in three sizes.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/progress-ring.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:ui",
+      "title": "Radio Group",
+      "description": "A single-choice group of round radios that fill with the accent.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/radio-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ring-chart",
+      "type": "registry:ui",
+      "title": "Ring Chart",
+      "description": "Concentric 270° rings, one per series, with a center total and a legend of big percentages.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/ring-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "score-bars",
+      "type": "registry:ui",
+      "title": "Score Bars",
+      "description": "Labeled horizontal bars with percentages under an eyebrow header; the best score is drawn in the accent.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/score-bars.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:ui",
+      "title": "Scroll Area",
+      "description": "A scroll container with a slim themed scrollbar, vertical by default and horizontal on request.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/scroll-area.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "search-pill",
+      "type": "registry:ui",
+      "title": "Search Pill",
+      "description": "A dark pill search field with a leading icon and an optional keyboard hint, built on Input Group.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/input-group.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/kbd.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/search-pill.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "segmented-progress",
+      "type": "registry:ui",
+      "title": "Segmented Progress",
+      "description": "Progress in discrete steps: rounded segments filled with the accent gradient under a label and percentage.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/segmented-progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "A pill dropdown for choosing one value from a short list.",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "A hairline that divides content, horizontally between sections or vertically inside a meta row.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/separator.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "A floating panel that slides in from any edge for details and secondary tasks without leaving the page.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/button.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "A pulsing placeholder block that holds the shape of content while it loads.",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/skeleton.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "A capsule slider with an accent gradient fill on a track; pass two values for a range.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sonner",
+      "type": "registry:ui",
+      "title": "Sonner",
+      "description": "Pill toasts via Sonner, with themed icons for success, info, warning, error and loading.",
+      "dependencies": [
+        "sonner",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/sonner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sparkline",
+      "type": "registry:ui",
+      "title": "Sparkline",
+      "description": "A responsive trend line for KPI tiles: area or line, an optional dotted grid and an accent marker on one point.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/sparkline.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "type": "registry:ui",
+      "title": "Spinner",
+      "description": "A spinning loader icon in the accent color for buttons and inline waits.",
+      "dependencies": [
+        "lucide-react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/spinner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stat-chip",
+      "type": "registry:ui",
+      "title": "Stat Chip",
+      "description": "A compact glass tile for one fact: icon in a glass disc, a bold value and a muted caption. StatChipGroup lays out two to four in equal columns.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/glass.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/stat-chip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "stat-tile",
       "type": "registry:ui",
       "title": "Stat Tile",
@@ -561,6 +1615,177 @@
       "files": [
         {
           "path": "components/ui/stat-tile.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "A pill switch for settings that take effect immediately.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "A semantic data table with muted headers, hairline rows and an optional footer for totals.",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Switch between related panels with a pill track and accent capsule, or an underlined line variant.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "A multi-line text field on surface-3 with rounded-2xl corners.",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/textarea.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": "Toggle",
+      "description": "A two-state chip that fills with the accent when pressed.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "title": "Toggle Group",
+      "description": "A set of toggles: separate chips for filters and layers, or a segmented capsule for exclusive choices.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/toggle.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/toggle-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "A short accent pill label shown on hover or focus, used to name icon buttons and show shortcuts.",
+      "dependencies": [
+        "@base-ui/react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "user-chip",
+      "type": "registry:ui",
+      "title": "User Chip",
+      "description": "Avatar, name and role in a pill: the signed-in user in the top bar.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/avatar.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/user-chip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "work-order-card",
+      "type": "registry:ui",
+      "title": "Work Order Card",
+      "description": "A field job at a glance: work order id, what and where, who leads it, a menu, and a progress slot underneath.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://hasdfa.github.io/pinea-ui-kit/r/pinea-tokens.json",
+        "https://hasdfa.github.io/pinea-ui-kit/r/avatar.json"
+      ],
+      "files": [
+        {
+          "path": "components/ui/work-order-card.tsx",
           "type": "registry:ui"
         }
       ]
