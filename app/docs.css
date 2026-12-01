@@ -1,0 +1,28 @@
+/* Docs-site only styles (not shipped in the registry). */
+:root {
+  --shiki-foreground: var(--foreground);
+  --shiki-background: transparent;
+  --shiki-token-constant: var(--chart-2);
+  --shiki-token-string: var(--primary);
+  --shiki-token-comment: var(--muted-foreground);
+  --shiki-token-keyword: var(--chart-3);
+  --shiki-token-parameter: var(--foreground);
+  --shiki-token-function: var(--primary-soft);
+  --shiki-token-string-expression: var(--primary);
+  --shiki-token-punctuation: var(--muted-foreground);
+  --shiki-token-link: var(--primary);
+}
+
+.code-block pre {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  background: transparent !important;
+}
+
+.code-block code {
+  counter-reset: line;
+}
